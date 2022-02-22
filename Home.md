@@ -1,6 +1,6 @@
 Welcome to the Roll20 wiki!
 
-*開発方針とか
+# 開発方針とか
 ----
 チャットからの入力はキャラクター名で受け取り、関数への引き渡しはcharacter_idで行う。
 プレイヤーはcharacter_idを直接入力するのは現実的ではない。
